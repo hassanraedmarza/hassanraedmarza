@@ -3,14 +3,14 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:101827,45:164e63,100:059669&text=Hassan%20Raed%20Marza&fontSize=44&fontColor=ffffff&fontAlignY=38&animation=fadeIn" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1000&color=E879A5&center=true&vCenter=true&width=750&lines=Cybersecurity+Student;Digital+Forensics+Enthusiast;Developer;Learn+%E2%80%A2+Build+%E2%80%A2+Investigate+%E2%80%A2+Improve"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1000&color=E879A5&center=true&vCenter=true&width=750&lines=Cybersecurity+Student;Digital+Forensics+Enthusiast;Developer;OSINT+Researcher;Learn+%E2%80%A2+Build+%E2%80%A2+Investigate+%E2%80%A2+Improve"/>
 
 <br/>
 
 <img src="https://img.shields.io/badge/DIGITAL%20FORENSICS-E879A5?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/NETWORK%20FORENSICS-38BDF8?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/BLUE%20TEAM-34D399?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/NETWORK%20SECURITY-A78BFA?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/OSINT-3%2B%20YEARS-34D399?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/BLUE%20TEAM-A78BFA?style=for-the-badge"/>
 
 </div>
 
@@ -77,6 +77,19 @@ I enjoy programming, investigating digital evidence, analyzing network behavior,
 
 ---
 
+<img src="https://capsule-render.vercel.app/api?type=transparent&height=48&text=OSINT%20Experience&fontSize=27&fontColor=38BDF8&fontAlign=left"/>
+
+<p>
+<img src="https://img.shields.io/badge/OSINT-3%2B%20Years-38BDF8?style=for-the-badge&logo=google&logoColor=white"/>
+<img src="https://img.shields.io/badge/REAL--WORLD-PRACTICE-34D399?style=for-the-badge"/>
+</p>
+
+Three years of practical, real-world experience in **Open-Source Intelligence (OSINT)**, applying intelligence gathering and research techniques in real-world contexts.
+
+Focused on researching, collecting, and analyzing publicly available information.
+
+---
+
 <img src="https://capsule-render.vercel.app/api?type=transparent&height=48&text=Programming%20Languages&fontSize=25&fontColor=38BDF8&fontAlign=left"/>
 
 <p>
@@ -105,6 +118,7 @@ I enjoy programming, investigating digital evidence, analyzing network behavior,
 
 - Digital Forensics
 - Network Forensics
+- Open-Source Intelligence (OSINT)
 - Network Security
 - Android Reverse Engineering
 - Smali & APK Analysis
@@ -115,6 +129,7 @@ I enjoy programming, investigating digital evidence, analyzing network behavior,
 
 - Network Forensics and traffic analysis.
 - Digital investigation methodologies.
+- OSINT research and intelligence analysis.
 - Blue Team security operations.
 - Building practical Python security tools.
 - Exploring Android application security.
